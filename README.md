@@ -1,7 +1,5 @@
 # Design Shark International: company site
 
-Static overview site with GSAP/Lenis motion (design language adopted from concretemanagement.ch), an inline admin editor (Muyi10-inspired) and one Vercel function (`/api/contact`) for the enquiry form. The small-batch production site (designsharknigeria.com) is a separate project; this site links to it.
-
 ## What is in this build
 
 - **`index.html`** — the single page, in the concretemanagement.ch visual language, matching the production site: dark hero with masked headline and image ribbon, preloader, blurred header, rolling-text nav, fill-on-hover pills, ruled rows, image cards.
